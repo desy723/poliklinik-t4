@@ -41,7 +41,7 @@
 
                     {{-- Body --}}
                     <tbody>
-                        @forelse ($jadwalPeriksas as $jadwalPeriksa)
+                        @forelse ($jadwalPeriksa as $jadwalPeriksa)
                         <tr class="hover:bg-slate-50 transition">
 
                             <td class="px-6 py-4 text-slate-500">
@@ -65,7 +65,7 @@
 
                                     {{-- Edit --}}
                                     <a href="{{ route('jadwal-periksa.edit', $jadwalPeriksa->id) }}" class="btn btn-sm bg-amber-500 hover:bg-amber-600 
-                                                  text-white border-none rounded-lg px-4">
+                                                text-white border-none rounded-lg px-4">
                                         <i class="fas fa-pen-to-square"></i>
                                         Edit
                                     </a>
@@ -75,8 +75,7 @@
                                         @csrf
                                         @method('DELETE')
                                         <button type="submit"
-                                            onclick="return confirm('Yakin ingin menghapus Data Jadwal Periksa ini?')" class="btn btn-sm bg-red-500 hover:bg-red-600 
-                                                       text-white border-none rounded-lg px-4">
+                                            class="btn btn-sm bg-red-500 hover:bg-red-600 text-white border-none rounded-lg px-4">
                                             <i class="fas fa-trash"></i>
                                             Hapus
                                         </button>
